@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0045-jump-game-ii](https://github.com/Mrghostraj/LeetCode-Practice/tree/master/0045-jump-game-ii) |
 | [0053-maximum-subarray](https://github.com/Mrghostraj/DSA/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/Mrghostraj/LeetCode-Practice/tree/master/0055-jump-game) |
+| [0056-merge-intervals](https://github.com/Mrghostraj/LeetCode-Practice/tree/master/0056-merge-intervals) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/Mrghostraj/LeetCode-Practice/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0088-merge-sorted-array](https://github.com/Mrghostraj/LeetCode-Practice/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Mrghostraj/DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -57,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Sorting
 |  |
 | ------- |
+| [0056-merge-intervals](https://github.com/Mrghostraj/LeetCode-Practice/tree/master/0056-merge-intervals) |
 | [0088-merge-sorted-array](https://github.com/Mrghostraj/LeetCode-Practice/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/Mrghostraj/LeetCode-Practice/tree/master/0169-majority-element) |
 | [0179-largest-number](https://github.com/Mrghostraj/LeetCode-Practice/tree/master/0179-largest-number) |
@@ -282,4 +284,8 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0274-h-index](https://github.com/Mrghostraj/LeetCode-Practice/tree/master/0274-h-index) |
+## Quicksort
+|  |
+| ------- |
+| [0056-merge-intervals](https://github.com/Mrghostraj/LeetCode-Practice/tree/master/0056-merge-intervals) |
 <!---LeetCode Topics End-->
